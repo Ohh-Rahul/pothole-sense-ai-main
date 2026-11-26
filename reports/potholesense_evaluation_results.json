@@ -1,0 +1,169 @@
+{
+  "created_at_utc": "2026-10-14T05:58:19.443311+00:00",
+  "checkpoint": {
+    "path": "C:\\Users\\RAHUL\\Documents\\AI&ML_PROJ\\road-damage-detector-main\\models\\road_damage_best.pt",
+    "sha256": "7f2ceb8f6f3dfcc8fffd98cb488281be725150aed0f06cf21c4db72b5cd0a62b",
+    "bytes": 89569358,
+    "backend": "pytorch",
+    "task": "detect",
+    "architecture": {
+      "module": "DetectionModel",
+      "yaml_class_count": 4,
+      "depth_multiple": 0.33,
+      "width_multiple": 0.5,
+      "layer_types": [
+        "C2f",
+        "Concat",
+        "Conv",
+        "Detect",
+        "SPPF",
+        "Upsample"
+      ]
+    },
+    "class_count": 4,
+    "names": {
+      "0": "Longitudinal Crack",
+      "1": "Transverse Crack",
+      "2": "Alligator Crack",
+      "3": "Potholes"
+    },
+    "class_order_codes": [
+      "D00",
+      "D10",
+      "D20",
+      "D40"
+    ],
+    "parameter_count": 11137148
+  },
+  "environment": {
+    "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "logical_cpu_count": 20,
+    "torch": "2.14.1+cpu",
+    "torch_cuda_build": null,
+    "cuda_available_to_torch": false,
+    "torch_visible_gpus": [],
+    "inference_device": "cpu",
+    "package_versions": {
+      "ultralytics": "8.4.175",
+      "torchvision": "0.29.1",
+      "onnxruntime": "1.31.0",
+      "opencv-python": "5.0.0.93",
+      "numpy": "2.5.4",
+      "pillow": "12.3.0",
+      "streamlit": "1.65.0",
+      "pandas": "3.0.6",
+      "pytest": "9.1.1"
+    }
+  },
+  "inference_settings": {
+    "image_size": 640,
+    "confidence_threshold": 0.25,
+    "iou_threshold": 0.45,
+    "batch_size": 1,
+    "warmup_runs": 10,
+    "timed_runs": 50
+  },
+  "validation_settings": {
+    "split": "test",
+    "confidence_threshold": 0.001,
+    "iou_threshold": 0.7,
+    "batch_size": 1
+  },
+  "benchmark_inputs": {
+    "sample_directory": "C:\\Users\\RAHUL\\Documents\\AI&ML_PROJ\\road-damage-detector-main\\samples",
+    "sample_count": 8,
+    "samples": [
+      {
+        "path": "C:\\Users\\RAHUL\\Documents\\AI&ML_PROJ\\road-damage-detector-main\\samples\\road_02.jpg",
+        "dimensions": [
+          675,
+          453
+        ]
+      },
+      {
+        "path": "C:\\Users\\RAHUL\\Documents\\AI&ML_PROJ\\road-damage-detector-main\\samples\\road_03.jpg",
+        "dimensions": [
+          676,
+          453
+        ]
+      },
+      {
+        "path": "C:\\Users\\RAHUL\\Documents\\AI&ML_PROJ\\road-damage-detector-main\\samples\\road_04.jpg",
+        "dimensions": [
+          330,
+          247
+        ]
+      },
+      {
+        "path": "C:\\Users\\RAHUL\\Documents\\AI&ML_PROJ\\road-damage-detector-main\\samples\\road_05.jpg",
+        "dimensions": [
+          617,
+          324
+        ]
+      },
+      {
+        "path": "C:\\Users\\RAHUL\\Documents\\AI&ML_PROJ\\road-damage-detector-main\\samples\\road_06.jpg",
+        "dimensions": [
+          638,
+          480
+        ]
+      },
+      {
+        "path": "C:\\Users\\RAHUL\\Documents\\AI&ML_PROJ\\road-damage-detector-main\\samples\\road_07.jpg",
+        "dimensions": [
+          4864,
+          3648
+        ]
+      },
+      {
+        "path": "C:\\Users\\RAHUL\\Documents\\AI&ML_PROJ\\road-damage-detector-main\\samples\\road_08.jpg",
+        "dimensions": [
+          3648,
+          5472
+        ]
+      },
+      {
+        "path": "C:\\Users\\RAHUL\\Documents\\AI&ML_PROJ\\road-damage-detector-main\\samples\\road_09.jpg",
+        "dimensions": [
+          1050,
+          700
+        ]
+      }
+    ]
+  },
+  "latency": {
+    "model_predict_call_wall_time": {
+      "mean_ms": 112.04623600002378,
+      "median_ms": 111.59929999848828,
+      "p95_ms": 127.72907499456777,
+      "throughput_images_per_second": 8.92488704395021,
+      "measurements": 50
+    },
+    "application_detector_call_wall_time": {
+      "mean_ms": 114.78577200090513,
+      "median_ms": 115.45005001244135,
+      "p95_ms": 130.86589501035633,
+      "throughput_images_per_second": 8.711881120528725,
+      "measurements": 50
+    },
+    "ultralytics_forward_stage": {
+      "mean_ms": 108.74907799938228,
+      "median_ms": 108.29869998269714,
+      "p95_ms": 124.26586998772108,
+      "throughput_images_per_second": 9.19548025966418,
+      "measurements": 50
+    },
+    "notes": "Wall time covers Ultralytics preprocessing, forward pass, NMS and result construction; excludes image decode, application rendering and file I/O. The forward-stage values come from Ultralytics Results.speed. Batch size is 1."
+  },
+  "accuracy": {
+    "status": "pending",
+    "reason": "No dataset YAML was supplied; no accuracy metric was calculated."
+  },
+  "video": {
+    "status": "not_run",
+    "reason": "No representative video file was supplied."
+  },
+  "output_json": "C:\\Users\\RAHUL\\Documents\\AI&ML_PROJ\\road-damage-detector-main\\reports\\potholesense_evaluation_results.json"
+}
